@@ -73,6 +73,8 @@ Stack: Vite, TypeScript, no UI framework, one canvas. Web MIDI for the keyboard,
 | `vite.config.ts` | Lists the pages and writes `sitemap.xml`, `robots.txt`, and `llms.txt` at build time. On the live build only, it adds the visit counters (Vercel Web Analytics and Stats, Antonio's Umami). |
 | `package.json` | Its `homepage` field is the public address of the site. |
 | `vercel.json` | Clean URLs and security headers for Vercel. |
+| `docs/NATIVE.md` | This web app is frozen: Fermata, a native Swift app (repo `~/Developer/fermata`, private), replaces it. Read this before you start new work. |
+| `docs/PLAN.md` | The web plan it replaced. A record only. |
 | `docs/antoniwan-online/` | Info package for the Projects page of antoniwan.online. |
 | `docs/screenshots/` | Pictures for the README. Take new ones when the look of the app changes. |
 
