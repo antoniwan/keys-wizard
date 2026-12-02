@@ -10,6 +10,8 @@ The song stops at each note until you play the correct key.
 
 **[Open the app → keys.antoniwan.online](https://keys.antoniwan.online)**
 
+> **Keys Wizard is frozen.** It stays online and gets fixes only. Its successor is **Fermata**, a native Mac app for practising songs on piano or guitar. See [docs/NATIVE.md](docs/NATIVE.md).
+
 [![License: MIT](https://img.shields.io/badge/code-MIT-8b6cff.svg)](LICENSE)
 [![Songs: CC0](https://img.shields.io/badge/songs-CC0-5ee1ff.svg)](public/songs/README.md)
 ![Runs in the browser](https://img.shields.io/badge/runs%20in-the%20browser-ffd76a.svg)
