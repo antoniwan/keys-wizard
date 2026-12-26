@@ -66,6 +66,7 @@ function analytics(): Plugin {
                 'data-website-id': STATS.websiteId,
                 'data-domains': new URL(SITE).hostname,
                 'data-do-not-track': 'true',
+                'data-errors': 'true',
               },
               injectTo: 'head',
             },
